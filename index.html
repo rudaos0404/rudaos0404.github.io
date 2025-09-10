@@ -1,11 +1,72 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-    <meta charset="UTF-8">
-    <title>이경민의 첫 웹 페이지</title>
-</head>
-<body>
-    <h1>안녕하세요, 이경민의 웹 페이지입니다!</h1>
-    <p>GitHub Pages 배포 성공 🎉</p>
-</body>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title> Main </title>
+        
+        <style>
+            h1 {
+    text-align: center;
+}
+
+#txt_welcome {
+    text-align: center; 
+    margin-bottom: 50px;
+}
+
+.card_container {
+    display: flex;              /* 가로 배치 */
+    justify-content: center;    /* 가운데 정렬 */
+    gap: 30px;                  /* 카드 사이 간격 */
+    margin-top: 20px;
+    flex-wrap: nowrap;          /* 한 줄로만 유지 */
+}
+
+.card {
+    text-align: center;
+}
+
+.card_title {
+    font-size: 20px;
+}
+
+.card_button {
+    font-size: 25px;
+    width: 150px;
+    height: 30px;
+}
+
+.card_img {
+    width: 250px;   /* 화면에 맞게 크기 조절 */
+    height: 250px;
+}
+        </style>
+    </head>
+    <body>
+        <h1>이경민의 포트폴리오</h1>
+        <div id="txt_welcome">
+            안녕하세요 이경민입니다. <br>
+            개발자의 꿈을 키우고 있습니다.
+            <br>
+            <br>
+            <a href="/orderlist">order list</a>
+        </div>
+    <div style="display:grid; grid-template-columns: 1fr 1fr 1fr;">
+        <div class="card"> 
+            <img class="card_img" src="./img/skincare.jpg">
+            <p class="card_title">skincare</p>
+            <input class="card_button" type="button" value="order" onclick="location.href='/order?productId=1'">
+        </div>    
+        <div class="card"> 
+            <img class="card_img" src="./img/facemask.jpg">
+            <p class="card_title">facemask</p>
+            <input class="card_button" type="button" value="order" onclick="location.href='/order?productId=2'">
+        </div>    
+        <div class="card"> 
+            <img class="card_img" src="./img/device.jpg">
+            <p class="card_title">device</p>
+            <input class="card_button" type="button" value="order" onclick="location.href='/order?productId=3'">
+        </div>
+    </div>
+    </body>
 </html>
